@@ -1,6 +1,6 @@
 # Tin MTN
 
-Skill Codex cho quy trình thiết kế và hậu kỳ video YouTube của Tin MTN. Dùng để lên hướng hình cho MV, lofi và nhạc thiền, dựng trong CapCut, thiết kế thumbnail, viết tiêu đề và mô tả.
+Skill Codex cho quy trình thiết kế và hậu kỳ video YouTube của Tin MTN. Dùng để lên xu hướng cho MV, lofi và nhạc thiền, dựng trong CapCut, thiết kế thumbnail, viết tiêu đề và mô tả.
 
 ## Cài vào Codex
 
