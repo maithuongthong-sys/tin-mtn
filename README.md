@@ -32,3 +32,4 @@ Share your source video or outline, the audience and language, the requested del
 
 - [SKILL.md](SKILL.md) defines the workflow.
 - [references/production.md](references/production.md) gives editing and thumbnail examples by format.
+- [references/short-video-workflow.md](references/short-video-workflow.md) provides eight Vietnamese prompt templates, from topic research to a 30-day publishing plan.

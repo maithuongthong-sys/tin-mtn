@@ -5,6 +5,10 @@ description: Design and finish YouTube videos, Shorts, thumbnails, titles, and d
 
 # YouTube Video Production
 
+## Eight-step short-video workflow
+
+Use the [eight-step short-video workflow](references/short-video-workflow.md) for topic research, a 100-idea backlog, 60–90 second scripts, 9:16 storyboards, image-to-video prompts, voice and sound, final editing, or a 30-day cross-platform plan. Run only the steps requested. The Vietnamese prompt templates can be adapted to the language of the channel.
+
 ## Define the job
 
 - Read the brief and inspect available media. Identify which version is current, who the video is for, its language and format, and which deliverables are requested. Use the channel's brand guide, assets, and approved examples when available. Otherwise adopt a provisional style appropriate to the subject and audience.
