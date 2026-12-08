@@ -1,32 +1,34 @@
-# Tin MTN
+# YouTube Video Production
 
-Skill Codex cho quy trình thiết kế và hậu kỳ video YouTube của Tin MTN. Dùng để lên xu hướng cho MV, lofi và nhạc thiền, dựng trong CapCut, thiết kế thumbnail, viết tiêu đề và mô tả.
+A reusable Codex skill for planning, editing, and packaging YouTube videos and Shorts. It adapts to each channel's language, audience, brand assets, and preferred tools.
 
-## Cài vào Codex
+## Install in Codex
 
-Tải hoặc clone repo vào một thư mục tên `tin-mtn`. Đặt thư mục đó vào `~/.codex/skills/` (hoặc `$CODEX_HOME/skills/` nếu đã đổi vị trí lưu skill). Đường dẫn sau khi cài sẽ là `~/.codex/skills/tin-mtn/SKILL.md`.
+Download or clone this repository. Name the resulting directory `youtube-video-production` and copy it into `~/.codex/skills/` or `$CODEX_HOME/skills/` if configured. The installed path should end in `skills/youtube-video-production/SKILL.md`. Reopen Codex if the skill does not appear.
 
-Nếu đã tải repo về và Terminal đang mở ở thư mục chứa `tin-mtn`, chạy:
+From the directory containing the downloaded folder:
 
 ```sh
 skill_root="${CODEX_HOME:-$HOME/.codex}/skills"
 mkdir -p "$skill_root"
-if [ ! -e "$skill_root/tin-mtn" ]; then
-  cp -R tin-mtn "$skill_root/tin-mtn"
+if [ ! -e "$skill_root/youtube-video-production" ]; then
+  cp -R youtube-video-production "$skill_root/youtube-video-production"
 else
-  printf '%s\n' "Skill tin-mtn đã tồn tại. Kiểm tra bản cũ trước khi cập nhật."
+  printf '%s\n' "Skill already installed. Review the existing copy before updating."
 fi
 ```
 
-Nếu skill chưa hiện trong Codex, mở lại ứng dụng. CapCut, Canva và MoneyPrinterTurbo là công cụ tùy theo tác vụ và cần được kết nối hoặc cài riêng khi sử dụng.
+Editing or design apps are optional. Connect or install the app you want to use when the task calls for it.
 
-## Ví dụ
+## Examples
 
-> $tin-mtn dựng lại MV này trong CapCut, giữ nguyên âm thanh, làm thumbnail và viết tiêu đề, mô tả bằng tiếng Việt.
+> $youtube-video-production edit this tutorial into a 45-second Short. Keep the original narration and use the attached brand guide for captions.
 
-> $tin-mtn làm hai ảnh bìa để phân biệt bản hoài niệm và bản hùng ca của cùng một bài.
+> $youtube-video-production làm thumbnail, tiêu đề và mô tả tiếng Việt cho MV này. Ưu tiên tông màu trong bộ nhận diện đính kèm.
 
-## Nội dung repo
+Share your source video or outline, the audience and language, the requested deliverables, and any restrictions on audio or visuals. Add your brand guide or an approved example when you have one.
 
-- [SKILL.md](SKILL.md) chứa quy trình dựng, rà bản xuất và bàn giao.
-- [references/production.md](references/production.md) chứa mẫu nhịp dựng và thiết kế thumbnail theo thể loại.
+## Files
+
+- [SKILL.md](SKILL.md) defines the workflow.
+- [references/production.md](references/production.md) gives editing and thumbnail examples by format.
